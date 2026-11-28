@@ -1,0 +1,11 @@
+# Force GitHub Linguist to classify scripts and notebooks as Python
+*.py linguist-language=Python
+*.pyw linguist-language=Python
+*.ipynb linguist-language=Python
+
+# Exclude web/data files so Python stays the primary language
+*.html linguist-vendored
+*.css linguist-vendored
+*.js linguist-vendored
+*.csv linguist-documentation
+*.json linguist-documentation
